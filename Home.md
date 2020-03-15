@@ -1,4 +1,4 @@
-![](https://raw.github.com/jssosa10/miso4208/master/src/common/images/logo-uniandes.png)
+![](https://raw.github.com/jssosa10/parcial-pruebas/master/common/images/logo-uniandes.png)
 
 # PARCIAL 01 PRACTICO
 
