@@ -6,12 +6,12 @@
 
 1. Así se visualiza desde el navegador de un móvil:
 
-<img src="https://raw.github.com/jssosa10/parcial-pruebas/master/common/images/exploratorias-todoist/Bienvenida(web-movil).png" width="400">
+<img src="https://raw.github.com/jssosa10/parcial-pruebas/master/common/images/exploratorias-todoist/Bienvenida(web-movil).png" width="350">
 
-
+***
 2. Así se visualiza desde el navegador de una laptop:
 
-<img src="https://raw.github.com/jssosa10/parcial-pruebas/master/common/images/exploratorias-todoist/Bienvenida(web-laptop).png" width="700">
+<img src="https://raw.github.com/jssosa10/parcial-pruebas/master/common/images/exploratorias-todoist/Bienvenida(web-laptop).png" width="800">
 
 * Para esta prueba exploratoria tomaremos la siguiente configuración:
 
