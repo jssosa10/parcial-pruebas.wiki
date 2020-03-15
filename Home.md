@@ -1,4 +1,4 @@
-![](/common/images/logo-uniandes.png)
+![](https://raw.github.com/jssosa10//parcial-pruebas/master/common/images/logo-uniandes.png)
 
 # PARCIAL 01 PRACTICO
 
@@ -16,11 +16,16 @@ Repo que contiene las evidencias del parcial 01 practico desarrollado por:
 ## 1. PARTE WEB
 
 [[Pruebas exploratorias Todoist]]
+
 [[Estrategia de pruebas Todoist]]
+
 [[Set de Pruebas Todoist]]
+
 
 ## 2. MOBILE
 
 [[Pruebas exploratorias RedReader]]
+
 [[Estrategia de pruebas RedReader]]
+
 [[Bugs encontrados RedReader]]
