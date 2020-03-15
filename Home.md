@@ -22,7 +22,7 @@ Repo que contiene las evidencias del parcial 01 practico desarrollado por:
 [[Suite de Pruebas Todoist]]
 
 
-## 2. MOBILE
+## 2. PARTE MÓVIL
 
 [[Pruebas exploratorias RedReader]]
 
