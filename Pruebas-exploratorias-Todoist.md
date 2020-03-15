@@ -50,3 +50,14 @@
 
 <img src="https://raw.github.com/jssosa10/parcial-pruebas/master/common/images/exploratorias-todoist/setup_ok(Laptop).png" width="800">
 
+***
+* Llegamos a la vista principal de la aplicación donde podemos ver las opciones que nos ofrece:
+
+<img src="https://raw.github.com/jssosa10/parcial-pruebas/master/common/images/exploratorias-todoist/app(Laptop).png" width="800">
+
+* Aquí descubrimos que podemos:
+
+   + Administrar "Proyectos" (CRUD)
+      + Administrar "Secciones" (CRUD)
+         + Gestionar "Tareas" (CRUD)
+            + Gestionar "Subtareas" (CRUD)
