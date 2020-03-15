@@ -19,7 +19,7 @@ Repo que contiene las evidencias del parcial 01 practico desarrollado por:
 
 [[Estrategia de pruebas Todoist]]
 
-[[Set de Pruebas Todoist]]
+[[Suite de Pruebas Todoist]]
 
 
 ## 2. MOBILE
