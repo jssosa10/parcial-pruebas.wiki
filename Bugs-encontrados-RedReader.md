@@ -1,3 +1,16 @@
 ![](https://raw.github.com/jssosa10/miso4208/master/src/common/images/logo-uniandes.png)
 
-jsossa
+# Bugs Encontrados.
+
+
+1. La aplicación modificada presenta un borde rosado y no rojo.
+2. No funciona la opción cuenta.
+3. La opción de temas presenta la funcionalidad de la opción cuenta.
+4. No se encuentran los subreddits suscritos en la pantalla de home.
+5. La opción "Página principal" redirecciona a la funcionalidad de "Todo sobre los subreddits"
+6. La opción "Todos los subreddits" redirecciona a la funcionalidad de"Página principal"
+7. En la sección About el orden de los ítems no concuerda con el presentado en la app original
+8. Al ingresar a novedades, la aplicación se crashea.
+9. No se encuentra la opción de "Fijar al menú principal" al seleccionar un subreddit en el home.
+10. No se encuentra la opción de "Quitar del menú principal" al "Fijar al menú principal" un subreddit desde un subreddit.
+
