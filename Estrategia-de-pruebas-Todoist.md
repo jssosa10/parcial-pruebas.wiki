@@ -75,4 +75,4 @@ A continuación se proyecta la funcionalidad encontrada en las pruebas explorato
    + Priorizar
    + Asociar una tarea a una tarea (subtareas)
 
-Estas funcionalidades son la base para realizar el [[Suite de pruebas BDT]]
+Estas funcionalidades son la base para realizar el [[Suite de Pruebas Todoist]]
