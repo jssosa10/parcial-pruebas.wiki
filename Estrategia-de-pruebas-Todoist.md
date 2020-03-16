@@ -49,3 +49,29 @@ A continuación
 | Esploratoria |            |   ✔️   |             |          |
 | End2End(BDT) |     ✔️     |    ✔️  |             |          |
 |              |            |         |             |          |
+
+***
+# Funcionalidad
+
+A continuación se proyecta la funcionalidad encontrada en las pruebas exploratorias
+
++ Registro
++ Autenticación
++ Visualización de proyectos, ordenados por secciones y sus tareas | subtareas pendientes
++ Adminstración de Proyectos
+   + Adición
+   + Edición
+   + Eliminación
++ Administración de Secciones (dentro de un proyecto)
+   + Adición
+   + Edición
+   + Eliminación
++ Gestión de tareas | subtareas
+   + Adición
+   + Edición
+   + Eliminación
+   + Cambio de estado (Pendiente | Hecho)
+   + Programar para una fecha
+   + Priorizar
+
+
