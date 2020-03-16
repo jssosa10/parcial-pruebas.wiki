@@ -108,7 +108,7 @@ A continuación la evidencia de la exploracion de **Todoist**
 
 ***
 ***
-## Gestionar "Tareas" | "Subtareas"
+## Funcionalidad Gestionar "Tareas" | "Subtareas"
 
 * Permite adicionar una tarea:
 
@@ -145,3 +145,4 @@ A continuación la evidencia de la exploracion de **Todoist**
    + Recordatorios (PREMIUM)
    + Etiquetas (PREMIUM)
    + Actividad (PREMIUM)
+
