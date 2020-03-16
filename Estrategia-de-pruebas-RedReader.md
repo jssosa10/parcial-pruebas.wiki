@@ -9,11 +9,11 @@ Se estima un total de 8 horas / hombre desarrollar una suite de pruebas adecuada
 **infraestructura disponible** (Servidores locales) 
 
 **Herramientas a usar**
-Adb, ApkDecomplier, Calabash
+Adb, ApkDecomplier, Calabash, ResembleJS
 
 **Funcional o no funcional?**
 
-La pruebas principalmente seran funcionales sin embargo se guardaran capturas de pantalla de el resultado de los flujos de ejecución para poder realizar pruebas de regresión visual del app modificada. 
+La pruebas principalmente seran funcionales sin embargo se guardaran capturas de pantalla de el resultado de los flujos de ejecución para poder realizar pruebas de regresión visual del app modificada.
 
 
 # Objetivo de proceso de pruebas
@@ -35,7 +35,7 @@ De acuerdo a los hallazgos de la exploración realizada al app [Exploración](ht
 * Quitar un subreddit fijado desde el detalle de este.
 
 # Tipos y niveles de pruebas
-A este corte las pruebas serán de  End2End desde un nivel de pruebas aceptación / sistema
+A este corte las pruebas serán de  tipo BDT/End2End desde un nivel de pruebas aceptación / sistema
 
 |         | Aceptación | Sistema | Integración | Unitaria |
 |---------|:----------:|:-------:|:-----------:|:--------:|
