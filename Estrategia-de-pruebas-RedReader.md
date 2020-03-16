@@ -22,7 +22,7 @@ El objetivo en este sprint (parcial) es encontrar la mayor cantidad de bugs inse
 
 # Funcionalidades
 
-De acuerdo a la exploración realizada [Exploración](https://github.com/jssosa10/parcial-pruebas/wiki/Pruebas-exploratorias-RedReader) del app las funcionalidades a probar deben ser las siguientes.
+De acuerdo a los hallazgos de la exploración realizada al app[Exploración](https://github.com/jssosa10/parcial-pruebas/wiki/Pruebas-exploratorias-RedReader) las funcionalidades a probar deben ser las siguientes.
 
 * Ir a la sección de cuenta.
 * Ir a la sección de temas.
