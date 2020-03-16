@@ -76,7 +76,7 @@ A continuación la evidencia de la exploracion de **Todoist**
 
 * Permite adicionar Proyectos:
 
-<img src="https://raw.github.com/jssosa10/parcial-pruebas/master/common/images/exploratorias-todoist/addproject(Laptop).png" width="800">
+<img src="https://raw.github.com/jssosa10/parcial-pruebas/master/common/images/exploratorias-todoist/addprojet(Laptop).png" width="800">
 
 ***
 * Permite editar Proyectos:
