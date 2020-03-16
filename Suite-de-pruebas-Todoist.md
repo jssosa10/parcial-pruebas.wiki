@@ -1,6 +1,6 @@
 ![](https://raw.github.com/jssosa10/miso4208/master/src/common/images/logo-uniandes.png)
 
-# Contexto
+# Implementacíon
 
 El suite de pruebas automatizado se realizó con el framework de Cucumber que nos permite realizar BDT con la sintaxis Gherkin
 
