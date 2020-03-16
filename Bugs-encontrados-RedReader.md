@@ -14,3 +14,9 @@
 9. No se encuentra la opción de "Fijar al menú principal" al seleccionar un subreddit en el home.
 10. No se encuentra la opción de "Quitar del menú principal" al "Fijar al menú principal" un subreddit desde un subreddit.
 
+# Resultados pruebas.
+
+## Pruebas positivas en app original.
+
+![pruebas positivas](https://github.com/jssosa10/parcial-pruebas/blob/master/common/images/movil/pruebas_ok_limpia.png)
+
