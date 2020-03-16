@@ -14,6 +14,10 @@
 9. No se encuentra la opción de "Fijar al menú principal" al seleccionar un subreddit en el home.
 10. No se encuentra la opción de "Quitar del menú principal" al "Fijar al menú principal" un subreddit desde un subreddit.
 
+## Recreación de resultados.
+
+Las pruebas se realizaron utilizando Calabash por que la definición de las pruebas son lo suficientemente explicatiavs y a partir de estas es posible replicar los resultados. las pruebas se encuentran descritas en [pruebas](https://github.com/jssosa10/parcial-pruebas/blob/master/features/my_first.feature).
+
 # Resultados pruebas.
 
 ## Pruebas positivas en app original.
