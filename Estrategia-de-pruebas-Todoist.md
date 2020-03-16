@@ -73,5 +73,6 @@ A continuación se proyecta la funcionalidad encontrada en las pruebas explorato
    + Cambio de estado (Pendiente | Hecho)
    + Programar para una fecha
    + Priorizar
+   + Asociar una tarea a una tarea (subtareas)
 
-
+Estas funcionalidades son la base para realizar el [[Suite de pruebas BDT]]
