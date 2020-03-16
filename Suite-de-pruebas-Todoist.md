@@ -21,4 +21,4 @@ La funcionalidad que automatizamos evitando caer en _flakt tests_ es:
    + Cambio de estado (Pendiente | Hecho)
    + Asociar una tarea a una tarea (subtareas)
 
-La suite (.feature) de pruebas esta en la ruta: https://github.com/jssosa10/parcial-pruebas/master/
+La suite de pruebas (archivos .feature) esta en la ruta: https://github.com/jssosa10/parcial-pruebas/tree/master/features
