@@ -4,7 +4,7 @@
 
 El suite de pruebas automatizado se realizó con el framework de Cucumber que nos permite realizar BDT con la sintaxis Gherkin
 
-La funcionalidad que automatizamos evitando caer en _flakt tests_ es:
+La funcionalidad que automatizamos evitando caer en _flaky tests_ es:
 
 ## Funcionalidad _core_
 
