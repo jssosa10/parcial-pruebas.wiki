@@ -1,10 +1,10 @@
 ![](https://raw.github.com/jssosa10/miso4208/master/src/common/images/logo-uniandes.png)
 # Descripción app y arquitectura
-RedReader, es una apliacion que funciona como un cliente simple de Reddit, esta funciona con un patron ***Master-Detail*** y realiza multiples consultas http a los servicios de Reddit.
+RedReader, es una aplicacion que funciona como un cliente simple de Reddit, esta funciona con un patron ***Master-Detail*** y realiza multiples consultas http a los servicios de Reddit.
 
 # Contexto de ejecución del proceso de pruebas
 **Presupuesto**
-Se estima un total de 8 horas / hombre desarrollar una suite de pruebas adecuada para los objetivos del sprint (parcial). 
+Se estima un total de 8 horas / hombre para desarrollar una suite de pruebas adecuada para los objetivos del sprint (parcial). 
 
 **infraestructura disponible** (Servidores locales) 
 
