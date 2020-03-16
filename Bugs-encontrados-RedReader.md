@@ -20,3 +20,19 @@
 
 ![pruebas positivas](https://github.com/jssosa10/parcial-pruebas/blob/master/common/images/movil/pruebas_ok_limpia.png)
 
+## Pruebas negativas en app modificada.
+
+![pruebas negativas](https://github.com/jssosa10/parcial-pruebas/blob/master/common/images/movil/Pruebas_fail_modificada.png)
+
+## Difernecias En GUI.
+Diferencia Home
+![diff0](https://github.com/jssosa10/parcial-pruebas/blob/master/common/images/movil/diff.png)
+
+Diferencia Fijar SubReddit
+
+![diff1](https://github.com/jssosa10/parcial-pruebas/blob/master/common/images/movil/diff-2.png)
+
+Diferencias Acerca de
+
+![diff2](https://github.com/jssosa10/parcial-pruebas/blob/master/common/images/movil/diff-1.png)
+
