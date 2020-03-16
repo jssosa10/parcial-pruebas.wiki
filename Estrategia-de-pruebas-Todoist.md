@@ -53,7 +53,7 @@ A continuación
 ***
 # Funcionalidad
 
-A continuación se proyecta la funcionalidad encontrada en las pruebas exploratorias
+A continuación se proyecta la **funcionalidad encontrada** en las pruebas exploratorias
 
 + Registro
 + Autenticación
