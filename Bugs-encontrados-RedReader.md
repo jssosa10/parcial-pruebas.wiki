@@ -25,14 +25,19 @@
 ![pruebas negativas](https://github.com/jssosa10/parcial-pruebas/blob/master/common/images/movil/Pruebas_fail_modificada.png)
 
 ## Difernecias En GUI.
-Diferencia Home
+### Diferencia Home
 ![diff0](https://github.com/jssosa10/parcial-pruebas/blob/master/common/images/movil/diff.png)
 
-Diferencia Fijar SubReddit
+### Diferencia Fijar SubReddit
 
 ![diff1](https://github.com/jssosa10/parcial-pruebas/blob/master/common/images/movil/diff-2.png)
 
-Diferencias Acerca de
+### Diferencias Acerca de
 
 ![diff2](https://github.com/jssosa10/parcial-pruebas/blob/master/common/images/movil/diff-1.png)
+
+## ScreenShots escenarios
+
+Los screenshots del resultado de los escenarios sobre el app original se encuentran en la [carpeta](https://github.com/jssosa10/parcial-pruebas/tree/master/common/images/movil/screenshots_limpia) y los
+screenshots sobre el app modificada se encuentran en la [carpeta](https://github.com/jssosa10/parcial-pruebas/tree/master/common/images/movil/screenshots_modificada).
 
