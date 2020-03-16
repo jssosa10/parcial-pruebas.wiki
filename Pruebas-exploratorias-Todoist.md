@@ -59,5 +59,41 @@
 
    + Administrar "Proyectos" (CRUD)
       + Administrar "Secciones" (CRUD)
-         + Gestionar "Tareas" (CRUD)
-            + Gestionar "Subtareas" (CRUD)
+         + Gestionar "Tareas" | "Subtareas" (CRUD) (Programación, Priorizadas, Comentarios, Recordatorios(PREMIUM), Etiquetas (PREMIUM))
+
+***
+## Administrar "Proyectos" (CRUD)
+* Hacemos una exploración por esta funcionalidad:
+
+<img src="https://raw.github.com/jssosa10/parcial-pruebas/master/common/images/exploratorias-todoist/addproject(Laptop).png" width="800">
+
+<img src="https://raw.github.com/jssosa10/parcial-pruebas/master/common/images/exploratorias-todoist/editproject(Laptop).png" width="800">
+
+<img src="https://raw.github.com/jssosa10/parcial-pruebas/master/common/images/exploratorias-todoist/deleteproject(Laptop).png" width="800">
+
+***
+## Administrar "Secciones" (CRUD)
+* Hacemos una exploración por esta funcionalidad:
+
+<img src="https://raw.github.com/jssosa10/parcial-pruebas/master/common/images/exploratorias-todoist/newsection(Laptop).png" width="800">
+
+<img src="https://raw.github.com/jssosa10/parcial-pruebas/master/common/images/exploratorias-todoist/namenewsection(Laptop).png" width="800">
+
+<img src="https://raw.github.com/jssosa10/parcial-pruebas/master/common/images/exploratorias-todoist/editsection(Laptop).png" width="800">
+
+***
+## Gestionar "Tareas" | "Subtareas" (CRUD) (Programación, Priorización, Comentarios (PREMIUM), Recordatorios (PREMIUM), Etiquetas (PREMIUM), Actividad (PREMIUM) )
+* Hacemos una exploración por esta funcionalidad (omitimos las PREMIUM por que nuestra cuenta es FREE):
+
+<img src="https://raw.github.com/jssosa10/parcial-pruebas/master/common/images/exploratorias-todoist/addtask(Laptop).png" width="800">
+
+<img src="https://raw.github.com/jssosa10/parcial-pruebas/master/common/images/exploratorias-todoist/edittask(Laptop).png" width="800">
+
+<img src="https://raw.github.com/jssosa10/parcial-pruebas/master/common/images/exploratorias-todoist/scheduletask(Laptop).png" width="800">
+
+<img src="https://raw.github.com/jssosa10/parcial-pruebas/master/common/images/exploratorias-todoist/sorttask(Laptop).png" width="800">
+
+<img src="https://raw.github.com/jssosa10/parcial-pruebas/master/common/images/exploratorias-todoist/addsubtaskmode1(Laptop).png" width="800">
+
+<img src="https://raw.github.com/jssosa10/parcial-pruebas/master/common/images/exploratorias-todoist/addsubtaskmode2(Laptop).png" width="800">
+
