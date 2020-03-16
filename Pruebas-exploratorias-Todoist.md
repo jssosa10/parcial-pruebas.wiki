@@ -2,7 +2,6 @@
 
 A continuación la evidencia de la exploracion de **Todoist**
 
-***
 ## Sitio web
 
 * Ingresamos a la URL: https://todoist.com/es (nos redirecciona al contenido en español). Lo primero que notamos es que la pagina es _responsive_ (adaptable):
