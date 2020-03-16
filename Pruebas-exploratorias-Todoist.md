@@ -3,6 +3,9 @@
 # Prueba de exploración / humo
 
 ***
+***
+## Sitio web
+
 * Ingresamos a la URL: https://todoist.com/es (nos redirecciona al contenido en español). Lo primero que notamos es que la pagina es _responsive_ (adaptativa):
 
 1. Así se visualiza desde el navegador de un móvil:
@@ -22,6 +25,8 @@
    + Navegador web basado en Chromium
 
 ***
+***
+## Registro
 * Procedemos a registrarnos. En esta pantalla podemos observar distintas opciones para darse de alta:
 
    + Con cuenta de google
@@ -51,6 +56,9 @@
 <img src="https://raw.github.com/jssosa10/parcial-pruebas/master/common/images/exploratorias-todoist/setup_ok(Laptop).png" width="800">
 
 ***
+***
+## Vista principal
+
 * Llegamos a la vista principal de la aplicación donde podemos ver las opciones que nos ofrece:
 
 <img src="https://raw.github.com/jssosa10/parcial-pruebas/master/common/images/exploratorias-todoist/app(Laptop).png" width="800">
@@ -62,38 +70,77 @@
          + Gestionar "Tareas" | "Subtareas" (CRUD) (Programación, Priorizadas, Comentarios, Recordatorios(PREMIUM), Etiquetas (PREMIUM))
 
 ***
-## Administrar "Proyectos" (CRUD)
-* Hacemos una exploración por esta funcionalidad:
+***
+## Funcionalidad Administrar "Proyectos"
+
+* Permite adicionar Proyectos:
 
 <img src="https://raw.github.com/jssosa10/parcial-pruebas/master/common/images/exploratorias-todoist/addproject(Laptop).png" width="800">
 
+***
+* Permite editar Proyectos:
+
 <img src="https://raw.github.com/jssosa10/parcial-pruebas/master/common/images/exploratorias-todoist/editproject(Laptop).png" width="800">
+
+***
+* Permite eliminar Proyectos (esta pantalla de confirmación es igual en todas las eliminaciones de endidades):
 
 <img src="https://raw.github.com/jssosa10/parcial-pruebas/master/common/images/exploratorias-todoist/deleteproject(Laptop).png" width="800">
 
 ***
-## Administrar "Secciones" (CRUD)
-* Hacemos una exploración por esta funcionalidad:
+***
+## Funcionalidad Administrar "Secciones":
+
+* Permite adicionar una sección aun proyecto:
 
 <img src="https://raw.github.com/jssosa10/parcial-pruebas/master/common/images/exploratorias-todoist/newsection(Laptop).png" width="800">
 
+***
+* Permite nombrar una sección a adicionar:
+
 <img src="https://raw.github.com/jssosa10/parcial-pruebas/master/common/images/exploratorias-todoist/namenewsection(Laptop).png" width="800">
+
+***
+* Permite editar una sección:
 
 <img src="https://raw.github.com/jssosa10/parcial-pruebas/master/common/images/exploratorias-todoist/editsection(Laptop).png" width="800">
 
 ***
-## Gestionar "Tareas" | "Subtareas" (CRUD) (Programación, Priorización, Comentarios (PREMIUM), Recordatorios (PREMIUM), Etiquetas (PREMIUM), Actividad (PREMIUM) )
-* Hacemos una exploración por esta funcionalidad (omitimos las PREMIUM por que nuestra cuenta es FREE):
+***
+## Gestionar "Tareas" | "Subtareas"
+
+* Permite adicionar una tarea:
 
 <img src="https://raw.github.com/jssosa10/parcial-pruebas/master/common/images/exploratorias-todoist/addtask(Laptop).png" width="800">
 
+***
+* Permite editar una tarea:
+
 <img src="https://raw.github.com/jssosa10/parcial-pruebas/master/common/images/exploratorias-todoist/edittask(Laptop).png" width="800">
+
+***
+* Permite programar una tarea:
 
 <img src="https://raw.github.com/jssosa10/parcial-pruebas/master/common/images/exploratorias-todoist/scheduletask(Laptop).png" width="800">
 
+***
+* Permite priorizar una tarea:
+
 <img src="https://raw.github.com/jssosa10/parcial-pruebas/master/common/images/exploratorias-todoist/sorttask(Laptop).png" width="800">
+
+***
+* Permite adicionar subtareas desde la edición de una tarea:
 
 <img src="https://raw.github.com/jssosa10/parcial-pruebas/master/common/images/exploratorias-todoist/addsubtaskmode1(Laptop).png" width="800">
 
+***
+* Permite adicionar subtareas a la tarea superior:
+
 <img src="https://raw.github.com/jssosa10/parcial-pruebas/master/common/images/exploratorias-todoist/addsubtaskmode2(Laptop).png" width="800">
 
+* Finalmente omitimos las funcionalidades PREMIUM por que nuestra cuenta es FREE
+
+   + Comentarios (PREMIUM)
+   + Recordatorios (PREMIUM)
+   + Etiquetas (PREMIUM)
+   + Actividad (PREMIUM)
