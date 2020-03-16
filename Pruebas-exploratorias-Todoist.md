@@ -1,7 +1,5 @@
 ![](https://raw.github.com/jssosa10/parcial-pruebas/master/common/images/logo-uniandes.png)
 
-# Prueba de exploración / humo
-
 A continuación la evidencia de la exploracion de **Todoist**
 
 ***
