@@ -2,7 +2,8 @@
 
 # Prueba de exploración / humo
 
-***
+A continuación la evidencia de la exploracion de **Todoist**
+
 ***
 ## Sitio web
 
