@@ -41,3 +41,5 @@ A este corte las pruebas serán de  tipo BDT/End2End desde un nivel de pruebas a
 |---------|:----------:|:-------:|:-----------:|:--------:|
 | BDT/End2End |     ✔️     |    ✔️  |             |          |
 
+Además se realizara un proceso de regresión tanto en ambito de funcionalidades como en ambito visual.
+
