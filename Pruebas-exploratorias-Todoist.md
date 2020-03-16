@@ -7,7 +7,7 @@ A continuación la evidencia de la exploracion de **Todoist**
 ***
 ## Sitio web
 
-* Ingresamos a la URL: https://todoist.com/es (nos redirecciona al contenido en español). Lo primero que notamos es que la pagina es _responsive_ (adaptativa):
+* Ingresamos a la URL: https://todoist.com/es (nos redirecciona al contenido en español). Lo primero que notamos es que la pagina es _responsive_ (adaptable):
 
 1. Así se visualiza desde el navegador de un móvil:
 
@@ -30,8 +30,8 @@ A continuación la evidencia de la exploracion de **Todoist**
 ## Registro
 * Procedemos a registrarnos. En esta pantalla podemos observar distintas opciones para darse de alta:
 
-   + Con cuenta de google
-   + Con cuenta de facebook
+   + Con cuenta de Google
+   + Con cuenta de Facebook
    + Con un correo electrónico
 
 <img src="https://raw.github.com/jssosa10/parcial-pruebas/master/common/images/exploratorias-todoist/showRegister(Laptop).png" width="800">
@@ -66,9 +66,9 @@ A continuación la evidencia de la exploracion de **Todoist**
 
 * Aquí descubrimos que podemos:
 
-   + Administrar "Proyectos" (CRUD)
-      + Administrar "Secciones" (CRUD)
-         + Gestionar "Tareas" | "Subtareas" (CRUD) (Programación, Priorizadas, Comentarios, Recordatorios(PREMIUM), Etiquetas (PREMIUM))
+   + Administrar "Proyectos" _(CRUD)_
+      + Administrar "Secciones" _(CRUD)_
+         + Gestionar "Tareas" | "Subtareas" _(CRUD)(Programación, Prioridades, Comentarios (PREMIUM), Recordatorios (PREMIUM), Etiquetas (PREMIUM), Actividad (PREMIUM))_
 
 ***
 ***
@@ -84,7 +84,7 @@ A continuación la evidencia de la exploracion de **Todoist**
 <img src="https://raw.github.com/jssosa10/parcial-pruebas/master/common/images/exploratorias-todoist/editproject(Laptop).png" width="800">
 
 ***
-* Permite eliminar Proyectos (esta pantalla de confirmación es igual en todas las eliminaciones de endidades):
+* Permite eliminar Proyectos (esta pantalla de confirmación es igual en todas las eliminaciones de entidades):
 
 <img src="https://raw.github.com/jssosa10/parcial-pruebas/master/common/images/exploratorias-todoist/deleteproject(Laptop).png" width="800">
 
@@ -92,7 +92,7 @@ A continuación la evidencia de la exploracion de **Todoist**
 ***
 ## Funcionalidad Administrar "Secciones":
 
-* Permite adicionar una sección aun proyecto:
+* Permite adicionar una sección a un proyecto:
 
 <img src="https://raw.github.com/jssosa10/parcial-pruebas/master/common/images/exploratorias-todoist/newsection(Laptop).png" width="800">
 
@@ -139,6 +139,7 @@ A continuación la evidencia de la exploracion de **Todoist**
 
 <img src="https://raw.github.com/jssosa10/parcial-pruebas/master/common/images/exploratorias-todoist/addsubtaskmode2(Laptop).png" width="800">
 
+***
 * Finalmente omitimos las funcionalidades PREMIUM por que nuestra cuenta es FREE
 
    + Comentarios (PREMIUM)
